@@ -1,0 +1,8 @@
+/dist/
+/tools/
+*.dll
+*.exe
+*.pdb
+*.zip
+*.log
+*.tmp
