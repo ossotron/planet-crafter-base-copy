@@ -1,10 +1,10 @@
-# Base Builder — Copy & Move
+# Base Copy — Copy & Move
 
 **A base relocation and duplication tool for The Planet Crafter.** Move an entire settlement away from rising water or duplicate a working base, including its storage contents, without rebuilding every machine by hand.
 
 By **ossotron** · v0.2.2 · Early release
 
-> **Save safety:** Base Builder creates a separate save slot. It never overwrites your original world. The result becomes available after returning to the main menu and loading the new slot; this is not a live-paste mod. Back up your saves before using any mod.
+> **Save safety:** Base Copy creates a separate save slot. It never overwrites your original world. The result becomes available after returning to the main menu and loading the new slot; this is not a live-paste mod. Back up your saves before using any mod.
 
 ## Features
 
@@ -15,7 +15,7 @@ By **ossotron** · v0.2.2 · Early release
 - Preview the destination through a wireframe, floor grid, object bounds and a direction arrow. Red indicates a destination obstructed by another placed object's centre.
 - Keep the original world as a straightforward rollback point.
 
-Since v0.2.1, Base Builder also moves physically placed crops associated with supported hydroponic and harvestable-growth machines, instead of leaving them at the original location.
+Since v0.2.1, Base Copy also moves physically placed crops associated with supported hydroponic and harvestable-growth machines, instead of leaving them at the original location.
 
 ## Compatibility
 
@@ -36,19 +36,19 @@ No additional DLLs or tools are included or required by this plugin beyond the g
 
 ## Use
 
-1. Press **F10** to open Base Builder. Move is the default. To switch to Copy, press **F8** before completing your selection.
+1. Press **F10** to open Base Copy. Move is the default. To switch to Copy, press **F8** before completing your selection.
 2. Aim at a corner of your base and press **F7**. Aim at the opposite diagonal corner of the volume and press **F7** again. Include every floor: selection uses object centres, with 2 metres of extra vertical space below and 6 above the chosen corners. Do not accidentally include adjacent buildings.
 3. Aim at the new location. The yellow wireframe is the destination; the cyan outline is the source. You can adjust its orientation and height before locking it.
 4. Press **F7** to lock the destination. Check the preview and object counts, then press **F9** to create a new slot.
 5. Return to the main menu and load the newly created **BaseMove-…** or **BaseCopy-…** save. Confirm your base, inventories, and machines before continuing play in the new world.
 
-If an autosave occurs mid-operation, Base Builder reloads the updated save data and asks you to choose and confirm the destination again.
+If an autosave occurs mid-operation, Base Copy reloads the updated save data and asks you to choose and confirm the destination again.
 
 ### Controls
 
 | Key | Action |
 | --- | --- |
-| F10 | Open / close Base Builder |
+| F10 | Open / close Base Copy |
 | F7 | Set first corner, opposite corner, or destination |
 | Shift + F7 | Use the player's position instead of the aimed point |
 | F8 (before destination preview) | Switch Move / Copy |
